@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Qt/6.11.0/mingw_64/include",
+                "C:/Qt/6.11.0/mingw_64/include/QtWidgets",
+                "C:/Qt/6.11.0/mingw_64/include/QtGui",
+                "C:/Qt/6.11.0/mingw_64/include/QtCore",
+                "C:/Qt/6.11.0/mingw_64/include/QtXml",
+                "C:/Qt/6.11.0/mingw_64/include/QtQml",
+                "C:/Qt/6.11.0/mingw_64/mkspecs/win32-g++",
+                "C:/Qt/Tools/mingw1310_64/include",
+                "C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "WIN32",
+                "MINGW_HAS_SECURE_API",
+                "QT_NO_DEBUG",
+                "QT_WIDGETS_LIB",
+                "QT_GUI_LIB",
+                "QT_CORE_LIB"
+            ],
+            "compilerPath": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

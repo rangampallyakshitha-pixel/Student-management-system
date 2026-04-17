@@ -1,0 +1,48 @@
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Qt: qmake",
+            "command": "C:\\Qt\\6.11.0\\mingw_64\\bin\\qmake.exe",
+            "args": [
+                "Student.pro",
+                "CONFIG+=c++17"
+            ],
+            "options": {
+                "cwd": "C:\\Users\\PRANAV\\OneDrive\\Desktop\\Projects",
+                "env": {
+                    "PATH": "C:\\Qt\\Tools\\mingw1310_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": [
+                "$qmake"
+            ],
+            "group": "build"
+        },
+        {
+            "type": "shell",
+            "label": "Qt: Build (make)",
+            "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\mingw32-make.exe",
+            "args": [
+                "-j4"
+            ],
+            "options": {
+                "cwd": "C:\\Users\\PRANAV\\OneDrive\\Desktop\\Projects",
+                "env": {
+                    "PATH": "C:\\Qt\\Tools\\mingw1310_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "dependsOn": [
+                "Qt: qmake"
+            ]
+        }
+    ],
+    "version": "2.0.0"
+}

@@ -1,0 +1,5 @@
+C:/Users/PRANAV/OneDrive/Desktop/Projects/build/CMakeFiles/Student.dir
+C:/Users/PRANAV/OneDrive/Desktop/Projects/build/CMakeFiles/edit_cache.dir
+C:/Users/PRANAV/OneDrive/Desktop/Projects/build/CMakeFiles/rebuild_cache.dir
+C:/Users/PRANAV/OneDrive/Desktop/Projects/build/CMakeFiles/Student_autogen_timestamp_deps.dir
+C:/Users/PRANAV/OneDrive/Desktop/Projects/build/CMakeFiles/Student_autogen.dir
